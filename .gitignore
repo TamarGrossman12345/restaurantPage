@@ -1,0 +1,4 @@
+node_modules/
+
+# Build directory (optional, but usually ignored because it's auto-generated)
+dist/
