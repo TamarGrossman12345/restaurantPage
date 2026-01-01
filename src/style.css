@@ -77,3 +77,22 @@ p {
     padding: 5px 0;
     border-bottom: 1px solid #eee;
 }
+
+.menu-card {
+    border-bottom: 1px dashed #ffb347;
+    padding: 1.5rem 0;
+    margin-bottom: 1rem;
+}
+
+.menu-card h3 {
+    color: #d35400;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-card p {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
