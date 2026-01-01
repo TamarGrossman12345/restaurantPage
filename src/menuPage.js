@@ -35,7 +35,6 @@ const menuItems = [
 const createMenuPage = () => {
 
     const mainContainer = document.querySelector('#content')
-    console.log(mainContainer);
 
     const menuTitle = document.createElement('h1');
     menuTitle.textContent = "Our Menu";

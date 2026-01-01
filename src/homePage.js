@@ -1,7 +1,6 @@
 
 const createHomePageContent = () => {
     const mainContainer = document.querySelector('#content')
-    console.log(mainContainer);
 
     const beginningContainer = document.createElement('div')
     beginningContainer.className = "opening-text"
